@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bifrost Growth Plan: One Platform. Two Buying Motions.</title>
+<meta name="claude:search" content="Interactive Bifrost growth plan by Suvetha Sukumar, December 2026. The Big Picture shows the whole strategy at once: two engine doors, the USP, the positioning opportunity, Portkey and LiteLLM acquisition openings and a 90-day roadmap. Bifrost Gateway and Bifrost Edge each open into five short chapters with spotlight tiles, a typed terminal, animated journeys, a funnel and the Shadow AI Audit.">
+<style>
+:root{--ink:#0b0f0d;--bg:#f3f5f3;--line:#e1e6e2;--mut:#58625b;--g:#15803d;--gl:#e3f4e9;--b:#2563eb;--bl:#e4ecfd;--acc:var(--ink);--acc2:#e8efe9;--tint:#eceff0;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+--f-lab:12.5px;--f-s:15px;--f-b:17px;--f-lead:clamp(19px,2.3vw,24px);--f-h3:clamp(21px,2.5vw,27px);--f-h2:clamp(29px,4.6vw,46px);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:var(--f-b)/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+body[data-s=gateway]{--acc:var(--g);--acc2:#4ade80;--tint:var(--gl)}body[data-s=edge]{--acc:var(--b);--acc2:#60a5fa;--tint:var(--bl)}
+main{max-width:1060px;margin:0 auto;padding:16px 16px 48px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.hero{--mx:75%;--my:10%;background:var(--ink);color:#fff;border-radius:28px;padding:22px 26px 24px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(340px circle at var(--mx) var(--my),rgba(96,165,250,.16),rgba(74,222,128,.08) 50%,transparent 75%);pointer-events:none}
+.hero>*{position:relative}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px 14px;flex-wrap:wrap;font:var(--f-lab) var(--mono);color:#9fb2a7}
+.top b{color:#fff;font-weight:600}
+.eb{font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#4ade80}
+.nm0{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.li{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1px solid rgba(255,255,255,.32);color:#fff;transition:all .25s}
+.li svg{width:15px;height:15px}.li:hover{background:#fff;color:var(--ink);transform:translateY(-2px)}
+h1{font:700 clamp(34px,6.4vw,60px)/1.04 system-ui,sans-serif;letter-spacing:-.035em;margin:26px 0 0}
+h1 em{font-style:normal;background:linear-gradient(90deg,#4ade80,#60a5fa);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font:14px var(--mono);color:#9fb2a7;margin:14px 0 0}
+.map{position:relative;height:136px;margin-top:22px}
+.rail{position:absolute;left:14%;right:14%;top:31px;height:2px;background:linear-gradient(90deg,#4ade80,#60a5fa);opacity:.4}
+.pk{position:absolute;top:27px;left:14%;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#4ade80;box-shadow:0 0 12px #4ade80;animation:pk 6s linear infinite}
+.pk.r{background:#60a5fa;box-shadow:0 0 12px #60a5fa;animation-direction:reverse;animation-delay:-3s}
+@keyframes pk{to{left:86%}}
+.nd{position:absolute;top:0;transform:translateX(-50%);width:34%;text-align:center;background:none;border:0;color:#fff;padding:0}
+.ic{width:64px;height:64px;margin:0 auto;border-radius:20px;border:1px solid rgba(255,255,255,.22);background:#0b0f0d;display:grid;place-items:center;transition:all .3s;color:#cfd9d3}
+.ic svg{width:28px;height:28px}.nd:hover .ic{border-color:rgba(255,255,255,.6);transform:translateY(-3px)}
+.nd b{display:block;margin-top:12px;font-size:16px;font-weight:600;line-height:1.25}.nd span{display:block;font:var(--f-lab)/1.4 var(--mono);color:#9fb2a7;margin-top:2px}
+.nd[aria-pressed=true] .ic{border-color:#fff;color:#fff;box-shadow:0 0 0 6px rgba(255,255,255,.08)}
+.nd[data-s=gateway][aria-pressed=true] .ic{border-color:#4ade80;color:#4ade80;box-shadow:0 0 28px rgba(74,222,128,.38)}
+.nd[data-s=edge][aria-pressed=true] .ic{border-color:#60a5fa;color:#60a5fa;box-shadow:0 0 28px rgba(96,165,250,.38)}
+@media(max-width:560px){.hero{padding:20px 18px}.map{height:116px}.nd{width:36%}.nd b{font-size:14px;white-space:nowrap}.nd span{display:none}.ic{width:58px;height:58px}.rail{top:29px}.pk{top:25px}}
+.chap{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:18px 0 4px}
+.cp{display:flex;flex-direction:column;gap:3px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 16px;transition:transform .25s,border-color .25s,background .25s}
+.cp i{font:700 var(--f-lab) var(--mono);color:var(--acc);font-style:normal}
+.cp b{font-size:17px;line-height:1.25}.cp span{font:var(--f-lab)/1.4 var(--mono);color:var(--mut)}
+.cp:hover{transform:translateY(-3px);border-color:var(--acc)}
+.cp[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}.cp[aria-selected=true] i{color:var(--acc2)}.cp[aria-selected=true] span{color:#b7c6bc}
+@media(max-width:860px){.chap{display:flex;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;padding-bottom:4px}.chap::-webkit-scrollbar{display:none}.cp{flex:0 0 200px;scroll-snap-align:start}}
+.view{margin-top:16px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--d,0s)}.rv.in{opacity:1;transform:none}
+.blk{margin:30px 0 22px}
+.kick{font:600 var(--f-lab) var(--mono);color:var(--acc);letter-spacing:.04em;text-transform:lowercase}
+h2{font:700 var(--f-h2)/1.08 system-ui,sans-serif;letter-spacing:-.035em;margin:8px 0 0}
+h3{font:700 var(--f-h3)/1.2 system-ui,sans-serif;letter-spacing:-.02em;margin:34px 0 14px}
+.lead{font:500 var(--f-lead)/1.5 system-ui,sans-serif;margin:8px 0 0;letter-spacing:-.01em}
+.stmt{font:700 clamp(26px,4.2vw,44px)/1.12 system-ui,sans-serif;letter-spacing:-.03em;margin:14px 0 0;max-width:20em}
+.caret::after{content:"▍";color:var(--acc);animation:bk 1s steps(1) infinite}@keyframes bk{50%{opacity:0}}
+.bento{display:grid;gap:14px;grid-template-columns:repeat(12,1fr);margin-top:14px}
+.s12{grid-column:span 12}.s7{grid-column:span 7}.s6{grid-column:span 6}.s5{grid-column:span 5}.s4{grid-column:span 4}
+@media(max-width:780px){.bento>*{grid-column:span 12}}
+.t{position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:26px;padding:28px;transition:transform .3s,box-shadow .3s,border-color .3s}
+.t>*{position:relative}
+.t::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(280px circle at var(--px,70%) var(--py,0%),color-mix(in srgb,var(--c,var(--acc)) 15%,transparent),transparent 70%)}
+.t:hover::before{opacity:1}
+.t.dark{background:var(--ink);color:#fff;border-color:var(--ink)}.t.dark .kick{color:#4ade80}
+@media(max-width:560px){.t{padding:22px 20px}}
+.t p{margin:0}.t .body{font-size:var(--f-b)}
+.door{text-align:left;font:inherit;color:inherit;border-top:6px solid var(--c);display:block;width:100%}
+.door:hover{transform:translateY(-6px);box-shadow:0 24px 40px -26px var(--c);border-color:var(--c)}
+.door .kick{color:var(--c)}
+.door b{display:block;font:700 clamp(28px,3.4vw,38px)/1.1 system-ui;letter-spacing:-.04em;margin:8px 0 10px}
+.door p{color:#3b443e}
+.go{display:inline-flex;gap:10px;margin-top:20px;font:700 14px var(--mono);color:var(--c)}.go i{font-style:normal;transition:transform .3s}.door:hover .go i{transform:translateX(7px)}
+.mega{font:700 clamp(30px,4.6vw,50px)/1.05 system-ui;letter-spacing:-.04em;margin:12px 0 0;background:linear-gradient(90deg,#4ade80,#60a5fa);-webkit-background-clip:text;background-clip:text;color:transparent}
+.dg{display:flex;align-items:center;gap:12px;margin:18px 0 20px;flex-wrap:wrap}
+.nb2{padding:10px 16px;border-radius:14px;background:var(--ink);color:#fff;font:600 14px var(--mono)}
+.wire{position:relative;flex:1;min-width:60px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--g),var(--b))}
+.wire::after{content:"";position:absolute;top:-4px;left:0;width:11px;height:11px;border-radius:50%;background:#fff;border:3px solid var(--b);animation:wr 3s ease-in-out infinite alternate}
+@keyframes wr{to{left:calc(100% - 11px)}}
+@keyframes wr2{to{top:calc(100% - 7px)}}
+@media(max-width:560px){.dg{flex-direction:column;align-items:flex-start}.wire{flex:none;width:3px;height:40px;min-width:0;margin-left:24px;background:linear-gradient(180deg,var(--g),var(--b))}.wire::after{top:-4px;left:-4px;animation-name:wr2}}
+.co b{display:block;font:700 clamp(30px,3.6vw,40px)/1.1 system-ui;letter-spacing:-.04em;margin:8px 0 10px}.co p{color:#3b443e}
+.co{transition:transform .2s,box-shadow .3s}
+.tl{height:6px;border-radius:6px;background:#dde3df;margin:2px 0 16px;overflow:hidden}
+.tl i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--g),var(--b));transition:width 1.8s ease .2s}.in .tl i{width:100%}
+.phs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:780px){.phs{grid-template-columns:1fr}}
+.phh b{display:block;font:700 20px system-ui;letter-spacing:-.02em}.phh span{font:var(--f-lab) var(--mono);color:var(--mut)}
+.pc{border-radius:18px;padding:16px 18px;margin-top:10px;font-size:var(--f-b);font-weight:600;line-height:1.45}
+.pc small{display:block;font:700 var(--f-lab) var(--mono);text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+.pc.g{background:var(--gl)}.pc.g small{color:var(--g)}.pc.e{background:var(--bl)}.pc.e small{color:var(--b)}
+.rl{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.rl li{display:flex;align-items:center;gap:9px;background:var(--tint);border-radius:999px;padding:6px 16px 6px 6px;font-weight:600;font-size:16px}
+.rl b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--acc);color:#fff;font-size:14px}
+.note{margin-top:14px;padding:14px 16px;background:var(--tint);border-radius:14px;color:#2f3833;font-size:16px}
+.pg{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(215px,1fr))}
+.pn{position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 20px 20px;min-height:132px;font:600 18px/1.35 system-ui;letter-spacing:-.01em;transition:transform .25s,border-color .25s}
+.pn:hover{transform:translateY(-5px);border-color:var(--acc)}
+.pn em{position:absolute;right:12px;top:-8px;font:700 64px/1 system-ui;color:var(--tint);font-style:normal}.pn span{position:relative;display:block;padding-right:34px}
+.term{background:var(--ink);color:#e2fbec;border-radius:22px;overflow:hidden}
+.term .bar{display:flex;gap:6px;align-items:center;padding:13px 18px;font:var(--f-lab) var(--mono);color:#9fb2a7}
+.bar i{width:10px;height:10px;border-radius:50%;background:#4ade80}.bar i+i{background:#60a5fa}.bar i+i+i{background:#4b5750}
+.term p{margin:0;padding:6px 26px 30px;font:500 clamp(18px,2.6vw,26px)/1.5 var(--mono);min-height:96px}.term p::before{content:"$ ";color:#4ade80}
+.quote{font:600 clamp(20px,2.6vw,26px)/1.45 system-ui;letter-spacing:-.015em;margin-top:10px}
+.chc{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:start;padding:16px 4px;border-top:1px solid var(--line)}
+.chc:first-of-type{border-top:0}.chc i{font:700 var(--f-lab) var(--mono);color:var(--acc);font-style:normal;padding-top:4px}
+.chc b{font:700 20px system-ui;letter-spacing:-.02em}.chc p{grid-column:2;color:#3b443e;font-size:16px}
+.jr{list-style:none;margin:26px 0 0;padding:0;display:flex}
+.jr li{flex:1;position:relative;text-align:center;cursor:pointer}
+.jr li::before{content:"";position:absolute;top:15px;left:-50%;right:50%;height:3px;background:var(--line);transition:background .4s}
+.jr li:first-child::before{display:none}.jr li.done::before{background:var(--acc)}
+.jr b{position:relative;z-index:1;display:grid;place-items:center;margin:0 auto;width:32px;height:32px;border-radius:50%;background:#fff;border:2px solid #cdd5cf;font:700 var(--f-lab) var(--mono);transition:all .35s}
+.jr li.done b{background:var(--acc);border-color:var(--acc);color:#fff}
+.jr li.cur b{background:var(--ink);border-color:var(--ink);color:#fff;box-shadow:0 0 0 5px rgba(11,15,13,.1)}
+.jr span{display:block;margin-top:10px;padding:0 4px;font-size:15px;font-weight:600;line-height:1.35;color:#5f6963;transition:color .3s}
+.jr li.done span,.jr li.cur span{color:var(--ink)}
+@media(max-width:700px){.jr{flex-direction:column}.jr li{display:flex;gap:14px;text-align:left;padding:8px 0}.jr li::before{display:none}.jr li:not(:last-child)::after{content:"";position:absolute;left:15px;top:40px;bottom:-8px;width:3px;background:var(--line);transition:background .4s}.jr li.done:not(:last-child)::after{background:var(--acc)}.jr b{margin:0;flex:none}.jr span{margin:4px 0 0}}
+.hl2{display:flex;align-items:center;gap:12px;margin-top:20px;font:var(--f-lab) var(--mono);color:var(--mut);flex-wrap:wrap}
+.rp{white-space:nowrap;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 15px;font:600 var(--f-lab) var(--mono)}.rp:hover{border-color:var(--acc);color:var(--acc)}
+.mt{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(215px,1fr))}
+.mt div{background:var(--tint);border-radius:22px;padding:22px;min-height:140px;font:600 20px/1.3 system-ui;letter-spacing:-.01em;transition:transform .25s}.mt div:hover{transform:translateY(-5px)}
+.mt small{display:block;font:700 var(--f-lab) var(--mono);color:var(--acc);margin-bottom:22px}
+.fun{display:grid;gap:8px;margin-top:20px}
+.fn{width:var(--w);margin:0 auto;border-radius:18px;padding:18px 24px;text-align:center;background:var(--c);color:var(--t);transform:scaleX(.6);opacity:0;transition:transform .9s cubic-bezier(.2,1,.3,1) var(--d),opacity .6s var(--d)}
+.in .fn{transform:none;opacity:1}.fn b{display:block;font:700 20px system-ui;margin-bottom:3px}.fn span{font-size:16px}
+.aud{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.seven{flex:none;width:124px;height:124px;border-radius:50%;border:3px solid #60a5fa;display:grid;place-items:center;text-align:center;color:#fff;animation:ring 2.8s ease-out infinite}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(96,165,250,.5)}100%{box-shadow:0 0 0 26px rgba(96,165,250,0)}}
+.seven b{display:block;font:700 54px/1 system-ui}.seven span{font:var(--f-lab) var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#9fb2a7}
+.aud>div:last-child{flex:1 1 300px}.aud h4{margin:0 0 8px;font:700 clamp(24px,3vw,32px)/1.15 system-ui;letter-spacing:-.03em}.aud p{color:#cfdad3;font-size:var(--f-b)}
+.why{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.why li{background:var(--tint);border-radius:999px;padding:9px 18px;font-size:16px;font-weight:600}.why li::before{content:"✓  ";color:var(--acc)}
+.nextc{margin:34px 0 4px;display:flex;justify-content:flex-end}
+.nx{background:var(--ink);color:#fff;border:0;border-radius:999px;padding:14px 28px;font-weight:700;font-size:16px;transition:transform .2s}.nx:hover{transform:translateX(4px)}
+.cross{margin-top:28px;padding-top:20px;border-top:1px solid var(--line);display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.cross span{font:var(--f-lab) var(--mono);color:var(--mut);margin-right:auto}
+.xb{border:1px solid var(--line);background:#fff;border-radius:999px;padding:11px 20px;font-weight:600;font-size:16px;transition:all .2s}.xb:hover{border-color:var(--ink);transform:translateY(-2px)}
+.foot{text-align:center;font:var(--f-lab) var(--mono);color:var(--mut);margin-top:34px}.foot a{color:inherit}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.fn{opacity:1;transform:none}.tl i{width:100%}}
+</style>
+</head>
+<body data-s="bigpicture">
+<main>
+<header class="hero" id="hero">
+<div class="top"><span class="eb">Growth plan · Bifrost</span><span class="nm0"><b>Suvetha Sukumar</b><a class="li" href="https://www.linkedin.com/in/suvetha-sukumar/" target="_blank" rel="noopener noreferrer" aria-label="Suvetha Sukumar on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a><span>· December 2026</span></span></div>
+<h1>One platform. <em>Two buying motions.</em></h1>
+
+<div class="map">
+<div class="rail"></div><div class="pk"></div><div class="pk r"></div>
+<button class="nd" style="left:14%" data-s="gateway"><div class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="5" width="24" height="7" rx="2"/><rect x="4" y="14" width="24" height="7" rx="2"/><rect x="4" y="23" width="24" height="5" rx="2"/><path d="M9 8.5h.01M9 17.5h.01"/></svg></div><b>Bifrost Gateway</b><span>backend · bottom-up</span></button>
+<button class="nd" style="left:50%" data-s="bigpicture"><div class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M16 3l11 6v14l-11 6L5 23V9z"/><circle cx="16" cy="16" r="3"/></svg></div><b>The Big Picture</b><span>everything at a glance</span></button>
+<button class="nd" style="left:86%" data-s="edge"><div class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="6" y="7" width="20" height="14" rx="2"/><path d="M3 25h26"/></svg></div><b>Bifrost Edge</b><span>endpoint · top-down</span></button>
+</div>
+</header>
+<nav class="chap" id="chap" role="tablist" aria-label="Chapters" hidden></nav>
+<section class="view" id="view" aria-live="polite"></section>
+<div class="foot">Created by Suvetha Sukumar · December 2026 · <a href="https://www.linkedin.com/in/suvetha-sukumar/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+</main>
+<script>
+(function(){
+var G={tag:'Engine 1 · Bottom-up · Bifrost Gateway',line:'Win developers. Prove product value. Convert production usage.',
+icp:'AI-first startups and companies building AI-powered products that rely on multiple models and providers in their backend. These teams need a reliable gateway without having to build and maintain the infrastructure themselves.',
+roles:['AI Engineers','Backend Developers','DevOps Engineers','Platform Architects'],
+infl:'Tech leads and engineering managers can also be targeted as technical influencers and internal champions.',
+pains:['High latency and performance overhead','Provider outages and unreliable model availability','Slow or resource-heavy proxy infrastructure','Complexity of managing multiple model providers'],
+pos:'A high-performance, self-hosted AI gateway that simplifies multi-model infrastructure without compromising performance or control.',
+gtm:'Developers are the end users and often the initial evaluators. Let them experience the open-source product, validate its value in real workloads and drive adoption within their organizations.',
+ch:[['SEO','Competitor comparisons, alternative pages, migration guides and technical use cases.'],['GitHub','Quick-start guides, integrations, examples and developer contributions.'],['Developer communities','Build credibility through technical discussions, use-case walkthroughs and hands-on demos.']],
+jr:['Discover','Try open source','Successful deployment','Production usage','Team adoption','Enterprise upgrade'],
+met:['Qualified developer sign-ups','First successful deployments','Weekly Active Production Gateways (WAPG)','PQL-to-paid conversion rate']};
+var E={tag:'Engine 2 · Top-down · Bifrost Edge',line:'Sell the business problem. Demonstrate the visibility gap. Convert through proof.',
+icp:'Mid-market and large organizations where employees are increasingly using AI tools independently, creating challenges around security, data exposure, governance and uncontrolled adoption.',
+roles:['CISO','CIO','CTO','IT Director','IT Administrators'],
+infl:'Depending on the business case: COO, CFO and CEO.',
+pains:['Employees using unapproved AI tools without IT oversight','Confidential business data entering public AI platforms','Difficulty enforcing organization-wide AI governance','Uncontrolled AI consumption and associated costs'],
+pos:'Extend AI governance from backend infrastructure to employee endpoints, giving organizations visibility and control over workforce AI usage.',
+gtm:'Unlike the developer-led Gateway motion, Edge should be marketed directly to enterprise decision-makers. The initial conversation should focus on business risk and governance outcomes, not technical features.',
+ch:[['LinkedIn ABM','Reach decision-makers in selected AI-forward and security-conscious accounts with role-specific messaging.'],['Targeted outbound','Personalized email campaigns built around shadow AI risks and governance gaps.'],['SEO','Capture active demand around shadow AI, enterprise AI security and AI governance.']],
+jr:['Problem awareness','Discovery meeting','Product demo','POC','Enterprise conversion'],
+met:['Target accounts engaged','Qualified enterprise demos','POCs initiated','POC-to-paid conversion rate']};
+var RM=[['Days 1–30','Foundation','Refine positioning, identify SEO gaps and build migration assets.','Define enterprise ICPs, build account lists and prepare the Shadow AI campaign.'],
+['Days 31–60','Acquisition','Launch SEO, GitHub and developer community initiatives.','Launch LinkedIn ABM, targeted outbound and Shadow AI Audit pilot.'],
+['Days 61–90','Conversion','Optimize activation, production deployment and PQL conversion.','Convert audit engagement into demos and POCs; optimize enterprise conversion.']];
+var CH={gateway:[['Who we win','ICP · roles · pain points'],['How we win','Positioning · approach · channels'],['The journey','Conversion journey · metrics'],['Free-to-paid','PQLs · triggers · outreach'],['90 days','Execution roadmap']],
+edge:[['Who we win','ICP · roles · pain points'],['How we win','Positioning · approach · channels'],['The journey','Conversion journey · metrics'],['Shadow AI Audit','Campaign · why it works'],['90 days','Execution roadmap']]};
+var TTL={'90 days':'90-day execution roadmap','Free-to-paid':'Free-to-paid conversion'};
+var S='bigpicture',C={gateway:0,edge:0},T=[],RMo=matchMedia('(prefers-reduced-motion: reduce)').matches,$=function(i){return document.getElementById(i)};
+function ty(t,c){return '<span class="type'+(c?' '+c:'')+'" data-t="'+t+'"></span>'}
+function jr(a){return '<ol class="jr">'+a.map(function(x,i){return '<li data-i="'+i+'"><b>'+(i+1)+'</b><span>'+x+'</span></li>'}).join('')+'</ol>'}
+function road(w){return '<div class="tl"><i></i></div><div class="phs">'+RM.map(function(r){return '<div class="phh"><b>'+r[1]+'</b><span>'+r[0]+'</span>'+(w!=='e'?'<div class="pc g"><small>Gateway</small>'+r[2]+'</div>':'')+(w!=='g'?'<div class="pc e"><small>Edge</small>'+r[3]+'</div>':'')+'</div>'}).join('')+'</div>'}
+function rv(h,d){return '<div class="rv" style="--d:'+(d||0)+'s">'+h+'</div>'}
+function BP(){return '<div class="blk rv"><div class="kick">the big picture</div><h2>'+ty('Bifrost has two distinct growth opportunities, each with a different buyer, problem and adoption journey.')+'</h2></div>'+
+'<div class="bento"><button class="t door s6 rv" style="--c:var(--g)" data-go="gateway"><div class="kick">engine 1 · bottom-up</div><b>Bifrost Gateway</b><p>Developers need a reliable, high-performance infrastructure layer to manage AI workloads. Win them through product-led, bottom-up adoption.</p><span class="go">Explore in detail <i>→</i></span></button>'+
+'<button class="t door s6 rv" style="--c:var(--b);--d:.12s" data-go="edge"><div class="kick">engine 2 · top-down</div><b>Bifrost Edge</b><p>Enterprises need visibility and control over AI usage across employee devices. Win decision-makers through outcome-led, top-down marketing.</p><span class="go">Explore in detail <i>→</i></span></button></div>'+
+'<div class="bento"><div class="t dark s5 rv"><div class="kick">the USP</div><div class="mega">AI governance from endpoint to cloud</div></div>'+
+'<div class="t s7 rv" style="--d:.12s"><div class="kick">the positioning opportunity</div><div class="dg"><span class="nb2">Backend infrastructure</span><span class="wire"></span><span class="nb2">Employee endpoints</span></div><p class="lead" style="margin:0;font-weight:700;letter-spacing:-.02em">One connected AI governance platform, from backend infrastructure to employee endpoints.</p></div></div>'+
+'<div class="rv"><h3>Competitive acquisition opportunities</h3></div><div class="bento"><div class="t co s6 rv"><div class="kick">opportunity 1</div><b>Portkey</b><p>Use the acquisition by Palo Alto Networks as a potential opening to reach teams evaluating alternatives. Explore a 1-Click Portkey Importer to simplify compatible configuration migration.</p></div>'+
+'<div class="t co s6 rv" style="--d:.12s"><div class="kick">opportunity 2</div><b>LiteLLM</b><p>Reach teams reassessing gateway security and reliability following reported security incidents. Build comparison pages, migration guides and technical evaluations.</p></div></div>'+
+'<div class="rv"><h3>90-day execution roadmap</h3>'+road('both')+'</div>'}
+function ENG(s,c){var d=s==='edge'?E:G,k=CH[s][c][0],h='',nx='';
+h+='<div class="blk rv"><div class="kick">'+d.tag+'</div>'+(c===0?'<div class="stmt">'+ty(d.line)+'</div>':'<h2>'+(TTL[k]||k)+'</h2>')+'</div>';
+if(c===0)h+='<div class="bento"><div class="t s7 rv"><div class="kick">ICP</div><p class="lead">'+d.icp+'</p></div><div class="t s5 rv" style="--d:.1s"><div class="kick">target roles</div><ul class="rl">'+d.roles.map(function(r){return '<li><b>'+r.charAt(0)+'</b>'+r+'</li>'}).join('')+'</ul><div class="note">'+d.infl+'</div></div></div><div class="rv"><h3>Pain points and buying triggers</h3><div class="pg">'+d.pains.map(function(p,i){return '<div class="pn"><em>'+(i+1)+'</em><span>'+p+'</span></div>'}).join('')+'</div></div>';
+if(c===1)h+='<div class="rv"><div class="term"><div class="bar"><i></i><i></i><i></i>&nbsp;&nbsp;positioning</div><p>'+ty(d.pos)+'</p></div></div><div class="bento"><div class="t s5 rv"><div class="kick">go-to-market approach</div><p class="quote">'+d.gtm+'</p></div><div class="t s7 rv" style="--d:.1s"><div class="kick">channel mix</div>'+d.ch.map(function(x,i){return '<div class="chc"><i>0'+(i+1)+'</i><b>'+x[0]+'</b><p>'+x[1]+'</p></div>'}).join('')+'</div></div>';
+if(c===2)h+='<div class="t rv"><div class="kick">conversion journey</div>'+jr(d.jr)+'</div><div class="rv"><h3>Success metrics</h3><div class="mt">'+d.met.map(function(m,i){return '<div><small>0'+(i+1)+'</small>'+m+'</div>'}).join('')+'</div></div>';
+if(c===3&&s==='gateway')h+='<div class="t rv"><div class="kick">free-to-paid conversion</div><p class="lead">Turn open-source usage into enterprise opportunities by identifying users who are approaching organizational-scale requirements.</p><div class="fun">'+[['Identify PQLs','Track developers with increasing usage, production deployments and multiple team members.','100%','#14532d','#fff','0s'],['In-product triggers','Show relevant upgrade prompts when usage grows or users explore enterprise-level capabilities.','88%','#15803d','#fff','.25s'],['Personalized outreach','Reach high-intent users with tailored demos highlighting scalability, security and governance benefits.','76%','#bbf7d0','#0b0f0d','.5s']].map(function(f){return '<div class="fn" style="--w:'+f[2]+';--c:'+f[3]+';--t:'+f[4]+';--d:'+f[5]+'"><b>'+f[0]+'</b><span>'+f[1]+'</span></div>'}).join('')+'</div></div>';
+if(c===3&&s==='edge')h+='<div class="t dark rv"><div class="kick">campaign idea</div><div class="aud" style="margin-top:18px"><div class="seven"><div><b>7</b><span>days</span></div></div><div><h4>Make the risk visible before selling the solution</h4><p>Offer selected enterprises a free, 7-day Shadow AI Audit through Bifrost Edge. An audit-only pilot that monitors AI usage across employee endpoints without blocking applications or disrupting existing workflows.</p></div></div></div><div class="rv"><h3>Why this campaign works</h3><ul class="why"><li>Creates urgency</li><li>Reduces friction</li><li>Engages the right stakeholders</li><li>Makes the business case tangible</li></ul></div><div class="t rv" style="margin-top:18px"><div class="kick">campaign journey</div>'+jr(['Awareness','Audit request','IT deployment','Exposure report','Executive discussion','Demo/POC','Enterprise conversion'])+'</div>';
+if(c===4)h+='<div class="rv">'+road(s==='edge'?'e':'g')+'</div><div class="cross rv"><span>end of '+(s==='edge'?'Edge':'Gateway')+'</span><button class="xb" data-go="'+(s==='edge'?'gateway':'edge')+'">Explore '+(s==='edge'?'Gateway':'Edge')+' →</button><button class="xb" data-go="bigpicture">Back to the Big Picture</button></div>';
+if(c<4)h+='<div class="nextc"><button class="nx" data-ch="'+(c+1)+'">Next: '+CH[s][c+1][0]+' →</button></div>';
+return h}
+function run(r){var s=r.querySelectorAll('li');s.forEach(function(b){b.classList.remove('done','cur')});s.forEach(function(b,i){T.push(setTimeout(function(){b.classList.add('done')},RMo?0:350+i*260))})}
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('.jr').forEach(run);io.unobserve(e.target)}})},{threshold:.12}):null;
+function typeAll(){document.querySelectorAll('.type').forEach(function(el){var t=el.dataset.t,i=0;el.setAttribute('aria-label',t);if(RMo){el.textContent=t;return}el.classList.add('caret');(function f(){el.textContent=t.slice(0,++i);if(i<t.length)T.push(setTimeout(f,14));else el.classList.remove('caret')})()})}
+function render(scroll){T.forEach(clearTimeout);T=[];var big=S==='bigpicture',v=$('view');
+$('chap').hidden=big;
+if(!big){$('chap').innerHTML=CH[S].map(function(c,i){return '<button class="cp" role="tab" data-i="'+i+'" aria-selected="'+(i===C[S])+'"><i>0'+(i+1)+'</i><b>'+c[0]+'</b><span>'+c[1]+'</span></button>'}).join('')}
+var sel=$('chap').querySelector('[aria-selected=true]');if(sel)$('chap').scrollLeft=Math.max(0,sel.offsetLeft-($('chap').clientWidth-sel.offsetWidth)/2);
+v.innerHTML=big?BP():ENG(S,C[S]);typeAll();
+document.querySelectorAll('.rv').forEach(function(el){io?io.observe(el):el.classList.add('in')});
+if(scroll){var el=big?v:$('chap'),r=el.getBoundingClientRect();if(r.top<0||r.top>innerHeight*.7)window.scrollTo({top:scrollY+r.top-14,behavior:RMo?'auto':'smooth'})}}
+function setS(s,nh){S=s;document.body.dataset.s=s;document.querySelectorAll('.nd').forEach(function(n){n.setAttribute('aria-pressed',n.dataset.s===s)});render(!nh);if(!nh)location.hash=s}
+function setC(i){C[S]=Math.max(0,Math.min(4,i));render(true)}
+document.addEventListener('click',function(e){var t;
+if(t=e.target.closest('.nd'))return setS(t.dataset.s);
+if(t=e.target.closest('[data-go]'))return setS(t.dataset.go);
+if(t=e.target.closest('.cp'))return setC(+t.dataset.i);
+if(t=e.target.closest('[data-ch]'))return setC(+t.dataset.ch);
+if(e.target.closest('[data-play]')){T.forEach(clearTimeout);T=[];return run(document.querySelector('.jr'))}
+if(t=e.target.closest('.jr li')){var a=t.parentNode.children,i=+t.dataset.i;for(var k=0;k<a.length;k++){a[k].classList.toggle('done',k<i);a[k].classList.toggle('cur',k===i)}}});
+document.addEventListener('keydown',function(e){if(S==='bigpicture')return;if(e.key==='ArrowRight')setC(C[S]+1);if(e.key==='ArrowLeft')setC(C[S]-1)});
+document.addEventListener('pointermove',function(e){var t=e.target.closest&&e.target.closest('.t');if(t){var r=t.getBoundingClientRect();t.style.setProperty('--px',(e.clientX-r.left)+'px');t.style.setProperty('--py',(e.clientY-r.top)+'px')}});
+var h=$('hero');h.addEventListener('pointermove',function(e){var r=h.getBoundingClientRect();h.style.setProperty('--mx',(e.clientX-r.left)+'px');h.style.setProperty('--my',(e.clientY-r.top)+'px')});
+function fh(){var x=location.hash.slice(1);if(x==='platform')x='bigpicture';return x==='gateway'||x==='edge'||x==='bigpicture'?x:'bigpicture'}
+window.addEventListener('hashchange',function(){var x=fh();if(x!==S)setS(x,true)});
+setS(fh(),true);
+})();
+</script>
+</body>
+</html>
