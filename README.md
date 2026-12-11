@@ -1,5 +1,4 @@
 # bifrost
-Growth marketing strategy for Bifrost by MaximAI
 An interactive presentation outlining the growth strategy for Bifrost, covering two distinct buying motions: Bifrost Gateway and Bifrost Edge.
 
 Includes:
